@@ -1,0 +1,3 @@
+([('cuepoint4_gui',
+   '/Users/ghulammustafa/Desktop/python_cue/dist/cuepoint4_gui',
+   'EXECUTABLE')],)
